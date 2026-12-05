@@ -1,0 +1,215 @@
+{
+ "python": "3.9.6",
+ "numpy": "2.0.2",
+ "machine": "macOS-26.6.2-arm64-arm-64bit",
+ "repeats": 15,
+ "layouts": [
+  {
+   "n": 1000,
+   "layout": "Linked list (shuffled)",
+   "seconds": 0.00017125000000001167,
+   "iqr": 1.2909999999866084e-06,
+   "bytes_per_item": 407.648
+  },
+  {
+   "n": 1000,
+   "layout": "Object list",
+   "seconds": 0.00014587500000001752,
+   "iqr": 2.9589999999968253e-06,
+   "bytes_per_item": 366.514
+  },
+  {
+   "n": 1000,
+   "layout": "NumPy AoS",
+   "seconds": 5.0829999999890685e-06,
+   "iqr": 2.0899999997325835e-07,
+   "bytes_per_item": 82.968
+  },
+  {
+   "n": 1000,
+   "layout": "NumPy SoA",
+   "seconds": 3.833000000008635e-06,
+   "iqr": 1.2500000001747225e-07,
+   "bytes_per_item": 81.76
+  },
+  {
+   "n": 1000,
+   "layout": "NumPy SoA in-place",
+   "seconds": 2.874999999985528e-06,
+   "iqr": 1.260000000169459e-07,
+   "bytes_per_item": 81.792
+  },
+  {
+   "n": 10000,
+   "layout": "Linked list (shuffled)",
+   "seconds": 0.0015200000000000213,
+   "iqr": 1.3749999999979057e-05,
+   "bytes_per_item": 400.496
+  },
+  {
+   "n": 10000,
+   "layout": "Object list",
+   "seconds": 0.001262541000000006,
+   "iqr": 3.5292000000020085e-05,
+   "bytes_per_item": 360.9872
+  },
+  {
+   "n": 10000,
+   "layout": "NumPy AoS",
+   "seconds": 3.758399999997941e-05,
+   "iqr": 1.6660000000112696e-06,
+   "bytes_per_item": 80.2088
+  },
+  {
+   "n": 10000,
+   "layout": "NumPy SoA",
+   "seconds": 1.629100000000161e-05,
+   "iqr": 2.500000000349445e-07,
+   "bytes_per_item": 80.176
+  },
+  {
+   "n": 10000,
+   "layout": "NumPy SoA in-place",
+   "seconds": 1.3583000000039203e-05,
+   "iqr": 2.9200000001283755e-07,
+   "bytes_per_item": 80.1792
+  },
+  {
+   "n": 100000,
+   "layout": "Linked list (shuffled)",
+   "seconds": 0.025687832999999993,
+   "iqr": 0.0010523750000001053,
+   "bytes_per_item": 400.00112
+  },
+  {
+   "n": 100000,
+   "layout": "Object list",
+   "seconds": 0.012222792000000204,
+   "iqr": 0.00014991700000011043,
+   "bytes_per_item": 360.0568
+  },
+  {
+   "n": 100000,
+   "layout": "NumPy AoS",
+   "seconds": 0.0003029580000000198,
+   "iqr": 2.708999999878614e-06,
+   "bytes_per_item": 80.02088
+  },
+  {
+   "n": 100000,
+   "layout": "NumPy SoA",
+   "seconds": 0.00010416600000007215,
+   "iqr": 5.00000000069889e-07,
+   "bytes_per_item": 80.0176
+  },
+  {
+   "n": 100000,
+   "layout": "NumPy SoA in-place",
+   "seconds": 0.00010304200000010866,
+   "iqr": 4.999999998478444e-07,
+   "bytes_per_item": 80.01792
+  },
+  {
+   "n": 1000000,
+   "layout": "Linked list (shuffled)",
+   "seconds": 0.32999558399999973,
+   "iqr": 0.00816270900000049,
+   "bytes_per_item": 400.000112
+  },
+  {
+   "n": 1000000,
+   "layout": "Object list",
+   "seconds": 0.12534329100000008,
+   "iqr": 0.005660251000000116,
+   "bytes_per_item": 360.453424
+  },
+  {
+   "n": 1000000,
+   "layout": "NumPy AoS",
+   "seconds": 0.0053214590000010276,
+   "iqr": 0.0002038750000004086,
+   "bytes_per_item": 80.002088
+  },
+  {
+   "n": 1000000,
+   "layout": "NumPy SoA",
+   "seconds": 0.001121292000000551,
+   "iqr": 1.8333999996400507e-05,
+   "bytes_per_item": 80.00176
+  },
+  {
+   "n": 1000000,
+   "layout": "NumPy SoA in-place",
+   "seconds": 0.001137583999998526,
+   "iqr": 6.650099999916392e-05,
+   "bytes_per_item": 80.001792
+  }
+ ],
+ "locality": [
+  {
+   "n": 1000,
+   "order": "sequential",
+   "seconds": 1.250000000396767e-06,
+   "iqr": 4.19999999223819e-08
+  },
+  {
+   "n": 1000,
+   "order": "random",
+   "seconds": 1.5409999996052193e-06,
+   "iqr": 8.299999976202344e-08
+  },
+  {
+   "n": 10000,
+   "order": "sequential",
+   "seconds": 6.0420000025374065e-06,
+   "iqr": 1.2499999968440534e-07
+  },
+  {
+   "n": 10000,
+   "order": "random",
+   "seconds": 6.625000001037051e-06,
+   "iqr": 7.920000051342413e-07
+  },
+  {
+   "n": 100000,
+   "order": "sequential",
+   "seconds": 5.33750000002442e-05,
+   "iqr": 1.124999997159648e-06
+  },
+  {
+   "n": 100000,
+   "order": "random",
+   "seconds": 8.15830000000517e-05,
+   "iqr": 6.45799999787755e-06
+  },
+  {
+   "n": 1000000,
+   "order": "sequential",
+   "seconds": 0.0005279169999994338,
+   "iqr": 5.999999995509597e-06
+  },
+  {
+   "n": 1000000,
+   "order": "random",
+   "seconds": 0.0009148329999995042,
+   "iqr": 3.175000000155137e-05
+  },
+  {
+   "n": 10000000,
+   "order": "sequential",
+   "seconds": 0.0053208749999988925,
+   "iqr": 8.245700000131251e-05
+  },
+  {
+   "n": 10000000,
+   "order": "random",
+   "seconds": 0.04170291700000206,
+   "iqr": 0.0004681669999975213
+  }
+ ],
+ "conversion": {
+  "n": 1000000,
+  "objects_to_soa": 0.27651879200000096,
+  "aos_to_soa": 0.004584166000000778
+ }
+}
